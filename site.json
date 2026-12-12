@@ -31,6 +31,7 @@
       {
         "title": "XMR attestation pilot (alpha)",
         "url": "https://github.com/IP3-Studio/xmr-attestation-pilot",
+        "icon": "pilots/xmr-attestation-pilot.png",
         "blurb": "Five observers check a Monero stagenet payment and three of them sign it. Programs on LEZ publish that attestation once and let one agreement use it once. A Basecamp app runs the whole flow on one Mac.",
         "note": "Not an official Logos app. Demo and research only, test coins only, no guarantees: use at your own risk."
       }
