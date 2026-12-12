@@ -24,6 +24,18 @@
       "source": "https://github.com/IP3-Studio/Basecamp-presence-pilot"
     }
   },
+  "pilots": {
+    "heading": "Research pilots",
+    "intro": "Experimental work that is not in this catalogue. You build it from its source code; it cannot be installed from Basecamp.",
+    "items": [
+      {
+        "title": "XMR attestation pilot (alpha)",
+        "url": "https://github.com/IP3-Studio/xmr-attestation-pilot",
+        "blurb": "Five observers check a Monero stagenet payment and three of them sign it. Programs on LEZ publish that attestation once and let one agreement use it once. A Basecamp app runs the whole flow on one Mac.",
+        "note": "Not an official Logos app. Demo and research only, test coins only, no guarantees: use at your own risk."
+      }
+    ]
+  },
   "more": {
     "heading": "Discover more hobby apps built in Logos Basecamp",
     "links": [

@@ -98,6 +98,15 @@ for p in packages:
         </footer>
       </article>""")
 
+pilots = site.get("pilots")
+pilots_html = ""
+if pilots:
+    items = "".join(
+        f'<li><a href="{e(x["url"])}">{e(x["title"])}</a> <span class="hint">{e(x["url"].replace("https://", "").rstrip("/"))}</span>'
+        f'<p>{e(x["blurb"])}</p><p class="note">{e(x["note"])}</p></li>'
+        for x in pilots["items"])
+    pilots_html = f'  <h2 id="pilots">{e(pilots["heading"])}</h2>\n  <p>{e(pilots["intro"])}</p>\n  <ul class="pilots">{items}</ul>\n'
+
 more = site.get("more")
 more_html = ""
 if more:
@@ -177,6 +186,11 @@ page = f"""<!doctype html>
   ul.more {{ list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }}
   ul.more li {{ background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; display: flex; gap: 12px; flex-wrap: wrap; align-items: baseline; }}
   ul.more a {{ font-weight: 600; }}
+  ul.pilots {{ list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }}
+  ul.pilots li {{ background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }}
+  ul.pilots a {{ font-weight: 600; }}
+  ul.pilots p {{ margin: 6px 0 0; }}
+  ul.pilots .note {{ color: var(--warn); }}
   .foot {{ margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--faint); font-size: 0.9rem; }}
   .sr {{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }}
 </style>
@@ -227,7 +241,7 @@ page = f"""<!doctype html>
   </p>
   <p><button class="copy ghost" type="button" data-copy="did">Copy key</button></p>
 
-{more_html}
+{pilots_html}{more_html}
   <p class="foot">Catalogue source and scripts: <a href="{e(HOME)}">{e(HOME.replace('https://', ''))}</a>. This page loads nothing from other sites and does not track you.</p>
 </main>
 <script>
