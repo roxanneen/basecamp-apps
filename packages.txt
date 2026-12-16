@@ -1,10 +1,11 @@
-# One line per app: <source repo> <release tag> <package name> [attach]
+# One line per app: <source repo> <release tag> <package name> [attach|pin]
 # The catalogue re-publishes these releases as one signed package per app,
 # holding the macOS (Apple chip), Linux x86_64 and Linux ARM64 builds together.
 # "attach" also uploads the signed package to the app's own release as
 # <package name>.lgx, so a hand download gets the signed file.
+# "pin" keeps the app at its tag: release.sh never moves it to a newer release.
 roxanneen/Manifesto-app v0.1.6 manifesto_ui attach
 IP3-Studio/OneSecret v0.3.5 onesecret_ui
 IP3-Studio/Basecamp-chess-app v0.3.1 chess_ui
 IP3-Studio/Basecamp-presence-pilot v0.1.4 presence_ui
-IP3-Studio/xmr-attestation-pilot v0.2.0 xmr_attestation_alpha
+IP3-Studio/xmr-attestation-pilot v0.2.0 xmr_attestation_alpha pin

@@ -5,6 +5,7 @@
 #   scripts/release.sh            bring every app to its newest release
 #   scripts/release.sh --check    only say what is out of date; change nothing
 #
+# A packages.txt line ending in "pin" stays at its tag; change that tag by hand.
 # What it does, in order:
 #   1. looks up each app's newest release and updates packages.txt
 #   2. for a version the catalogue already has, fetches the signed package
@@ -50,6 +51,9 @@ tmp="$(mktemp)"; behind=0; pending=0
 while IFS= read -r line <&3; do
   case "$line" in ''|'#'*) printf '%s\n' "$line" >> "$tmp"; continue;; esac
   read -r repo tag name attach <<< "$line"
+  if [ "${attach:-}" = "pin" ]; then  # pinned: never moved to a newer release here
+    printf '%s\n' "$line" >> "$tmp"; say "${name}: pinned at ${tag}"; continue
+  fi
   # Newest published release, pre-releases included: an app may publish a
   # version as a pre-release first and let step 5 make it the latest once the
   # signed package is attached.
