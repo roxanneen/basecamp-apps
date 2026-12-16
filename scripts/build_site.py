@@ -3,8 +3,8 @@
 
     build_site.py <index.json> <icons dir>
 
-Reads the generated index.json (what Basecamp reads), site.json (titles and
-short descriptions written by hand) and logos-repo.json, and writes
+Reads the generated index.json (what Basecamp reads), site.json (titles,
+short descriptions and, where set, a tag written by hand) and logos-repo.json, and writes
 docs/index.html plus docs/icons/. The page is static: no scripts are needed
 to read it, nothing is loaded from another site, and nothing tracks a reader.
 """
@@ -86,7 +86,7 @@ for p in packages:
           {icon_html}
           <div>
             <h3>{e(title)}</h3>
-            <p class="tags"><span class="tag">{e(m.get('category', 'app'))}</span>{'<span class="tag signed" title="key fingerprint ' + e(FINGERPRINT) + '">signed by ' + e(SIGNER) + ' · ' + e(FINGERPRINT) + '</span>' if signed else '<span class="tag unsigned">not signed</span>'}</p>
+            <p class="tags"><span class="tag">{e(info.get('category') or m.get('category', 'app'))}</span>{'<span class="tag signed" title="key fingerprint ' + e(FINGERPRINT) + '">signed by ' + e(SIGNER) + ' · ' + e(FINGERPRINT) + '</span>' if signed else '<span class="tag unsigned">not signed</span>'}</p>
           </div>
         </header>
         <p class="blurb">{e(blurb)}</p>

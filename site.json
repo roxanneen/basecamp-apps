@@ -25,6 +25,7 @@
     },
     "xmr_attestation_alpha": {
       "title": "XMR attestation pilot (alpha)",
+      "category": "monero",
       "blurb": "Five observers check a Monero test payment and three of them sign it. Programs on LEZ publish that attestation once and let one agreement use it once. Runs local nodes: the app starts its own small LEZ chain and Monero test programs on your computer. Large download, about 398 MB: Basecamp allows 10 minutes, so it needs about 6 Mbit/s. Tested with Basecamp 0.4.0. Not an official Logos app. Demo and research only, test coins only, no guarantees: use at your own risk.",
       "source": "https://github.com/IP3-Studio/xmr-attestation-pilot"
     }
