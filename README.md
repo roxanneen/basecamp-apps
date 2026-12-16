@@ -16,9 +16,14 @@ Basecamp and you can install and update these apps from inside Basecamp, signed 
 | **OneSecret** | Share a secret that can be read once, with no server | [IP3-Studio/OneSecret](https://github.com/IP3-Studio/OneSecret) |
 | **Chess** | Play Stockfish, pass and play, or play a friend online | [IP3-Studio/Basecamp-chess-app](https://github.com/IP3-Studio/Basecamp-chess-app) |
 | **Presence pilot** | An experiment with presence beacons that cannot be linked to each other | [IP3-Studio/Basecamp-presence-pilot](https://github.com/IP3-Studio/Basecamp-presence-pilot) |
+| **XMR attestation pilot (alpha)** | Observers attest a Monero test payment, recorded on a local LEZ chain; runs local nodes | [IP3-Studio/xmr-attestation-pilot](https://github.com/IP3-Studio/xmr-attestation-pilot) |
 
 Works on macOS with an Apple chip and on 64-bit Linux desktops (x86_64 and ARM64). Not on Windows,
 Intel Macs, phones or tablets.
+
+The XMR attestation pilot is a large download, about 398 MB. Basecamp allows a download 10 minutes,
+so it needs about 6 Mbit/s. It runs local nodes (its own small LEZ chain and Monero test programs)
+on your computer, and it was tested with Basecamp 0.4.0.
 
 ## Add the catalogue to Basecamp
 
@@ -32,7 +37,7 @@ You need Basecamp 0.3.2 or newer.
    https://raw.githubusercontent.com/roxanneen/basecamp-apps/main/logos-repo.json
    ```
 
-4. Go back to **Applications** and scroll down to **Basecamp apps by thehat**. The four apps are
+4. Go back to **Applications** and scroll down to **Basecamp apps by thehat**. The five apps are
    listed there. Click one to install it.
 
 Basecamp shows these packages as signed by **thehat**. Updates arrive through the same list.
@@ -43,7 +48,7 @@ Basecamp shows these packages as signed by **thehat**. Updates arrive through th
   sandbox. Adding a catalogue means trusting whoever signs its packages.
 - **The packages are signed.** Each one carries an Ed25519 signature made with the publisher key
   below, and Basecamp checks it, along with the file's hash, before installing.
-- **This catalogue lists only its own four apps.** It never lists a package from the official Logos
+- **This catalogue lists only its own five apps.** It never lists a package from the official Logos
   catalogue. OneSecret and Chess need `delivery_module`, and Basecamp takes that from the official
   catalogue.
 - **The signature says who published the file.** It does not say the app is safe or reviewed. The

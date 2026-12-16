@@ -7,3 +7,4 @@ roxanneen/Manifesto-app v0.1.6 manifesto_ui attach
 IP3-Studio/OneSecret v0.3.5 onesecret_ui
 IP3-Studio/Basecamp-chess-app v0.3.1 chess_ui
 IP3-Studio/Basecamp-presence-pilot v0.1.4 presence_ui
+IP3-Studio/xmr-attestation-pilot v0.2.0 xmr_attestation_alpha

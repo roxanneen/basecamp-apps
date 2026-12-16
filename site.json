@@ -22,20 +22,12 @@
       "title": "Presence pilot",
       "blurb": "An experiment: presence beacons that rotate so an observer cannot link them to each other, while your friends still recognise you. Simulated locally or carried over Logos Messaging.",
       "source": "https://github.com/IP3-Studio/Basecamp-presence-pilot"
+    },
+    "xmr_attestation_alpha": {
+      "title": "XMR attestation pilot (alpha)",
+      "blurb": "Five observers check a Monero test payment and three of them sign it. Programs on LEZ publish that attestation once and let one agreement use it once. Runs local nodes: the app starts its own small LEZ chain and Monero test programs on your computer. Large download, about 398 MB: Basecamp allows 10 minutes, so it needs about 6 Mbit/s. Tested with Basecamp 0.4.0. Not an official Logos app. Demo and research only, test coins only, no guarantees: use at your own risk.",
+      "source": "https://github.com/IP3-Studio/xmr-attestation-pilot"
     }
-  },
-  "pilots": {
-    "heading": "Research pilots",
-    "intro": "Experimental work that is not in this catalogue. You build it from its source code; it cannot be installed from Basecamp.",
-    "items": [
-      {
-        "title": "XMR attestation pilot (alpha)",
-        "url": "https://github.com/IP3-Studio/xmr-attestation-pilot",
-        "icon": "pilots/xmr-attestation-pilot.png",
-        "blurb": "Five observers check a Monero stagenet payment and three of them sign it. Programs on LEZ publish that attestation once and let one agreement use it once. A Basecamp app runs the whole flow on one Mac.",
-        "note": "Not an official Logos app. Demo and research only, test coins only, no guarantees: use at your own risk."
-      }
-    ]
   },
   "more": {
     "heading": "Discover more hobby apps built in Logos Basecamp",
