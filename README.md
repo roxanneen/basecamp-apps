@@ -21,9 +21,10 @@ Basecamp and you can install and update these apps from inside Basecamp, signed 
 Works on macOS with an Apple chip and on 64-bit Linux desktops (x86_64 and ARM64). Not on Windows,
 Intel Macs, phones or tablets.
 
-The XMR attestation pilot is a large download, about 398 MB. Basecamp allows a download 10 minutes,
-so it needs about 6 Mbit/s. It runs local nodes (its own small LEZ chain and Monero test programs)
-on your computer, and it was tested with Basecamp 0.4.0.
+The XMR attestation pilot is a download of about 167 MB. Basecamp allows a download 10 minutes,
+so it needs about 2.3 Mbit/s. It runs local nodes (its own small LEZ chain and Monero test programs)
+on your computer, and it was tested with Basecamp 0.4.0 and 0.4.2
+(installing it from inside 0.4.2 is not tested yet).
 
 ## Add the catalogue to Basecamp
 
