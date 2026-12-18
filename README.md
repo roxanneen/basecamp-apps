@@ -23,8 +23,7 @@ Intel Macs, phones or tablets.
 
 The XMR attestation pilot is a download of about 167 MB. Basecamp allows a download 10 minutes,
 so it needs about 2.3 Mbit/s. It runs local nodes (its own small LEZ chain and Monero test programs)
-on your computer, and it was tested with Basecamp 0.4.0 and 0.4.2
-(installing it from inside 0.4.2 is not tested yet).
+on your computer, and it was tested with Basecamp 0.4.0 and 0.4.2.
 
 ## Add the catalogue to Basecamp
 
